@@ -1,9 +1,13 @@
 local M = {}
-local home = os.getenv("USERPROFILE")
+local home = os.getenv("USERPROFILE") .. "/.config/wezterm"
 
-M.black_white_texture_1 = home .. "/.config/wezterm/asserts/black-white-texture-1.jpg"
-M.ffff1111 = home .. "/.config/wezterm/asserts/ffff1111.jpg"
-M.yellow_black_texture_1 = home .. "/.config/wezterm/asserts/yellow-black-texture-1.jpg"
-M.bg_image = M.black_white_texture_1
+M.bg_image_1 = home .. "/asserts/black-white-texture-1.jpg"
+M.bg_image_2 = home .. "/asserts/ffff1111.jpg"
+M.bg_image_3 = home .. "/asserts/yellow-black-texture-1.jpg"
+M.bg_image_4_burry = home .. "/asserts/bg-blurred.png"
+
+-- M.bg_image_1 = "/asserts/black-white-texture-1.jpg"
+-- M.bg_image_2 = "/asserts/ffff1111.jpg"
+-- M.bg_image_3 = "/asserts/yellow-black-texture-1.jpg"
 
 return M
